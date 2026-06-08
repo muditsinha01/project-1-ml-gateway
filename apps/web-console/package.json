@@ -1,0 +1,22 @@
+{
+  "name": "web-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "mock package for SCA scanning",
+  "dependencies": {
+    "@babel/plugin-transform-modules-systemjs": "7.27.1",
+    "@babel/traverse": "7.20.0",
+    "@xmldom/xmldom": "0.8.11",
+    "braces": "3.0.2",
+    "fast-uri": "3.1.0",
+    "json5": "2.2.1",
+    "jsonwebtoken": "8.5.1",
+    "loader-utils": "3.2.0",
+    "qs": "2.3.3",
+    "rollup": "2.79.2",
+    "serialize-javascript": "6.0.2",
+    "tar": "6.2.1",
+    "underscore": "1.13.6",
+    "webpack-dev-middleware": "5.3.3"
+  }
+}

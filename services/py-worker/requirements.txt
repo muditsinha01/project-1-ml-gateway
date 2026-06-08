@@ -1,0 +1,5 @@
+fastmcp==2.2.0
+langchain-core
+litellm==1.82.5
+pyjwt==2.12.0
+urllib3==1.24.1

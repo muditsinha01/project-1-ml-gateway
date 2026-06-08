@@ -1,0 +1,3 @@
+fastmcp==2.14.7
+langchain-core==0.3.76
+litellm==1.83.1

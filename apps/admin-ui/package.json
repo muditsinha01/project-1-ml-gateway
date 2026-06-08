@@ -1,0 +1,11 @@
+{
+  "name": "admin-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "mock package for SCA scanning",
+  "dependencies": {
+    "@babel/plugin-transform-modules-systemjs": "7.29.0",
+    "@xmldom/xmldom": "*",
+    "serialize-javascript": "4.0.0"
+  }
+}
